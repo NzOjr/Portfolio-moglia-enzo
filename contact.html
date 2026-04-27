@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-fr="Contact — Enzo Moglia" data-en="Contact — Enzo Moglia">Contact — Enzo Moglia</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,200..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-banner" data-fr="✦ Site en construction — V2 de test ✦" data-en="✦ Work in progress — Test V2 ✦">✦ Site en construction — V2 de test ✦</div>
+
+<nav>
+  <a href="index.html" class="logo">Enzo M.</a>
+  <ul class="nav-links">
+    <li><a href="index.html" data-fr="Accueil" data-en="Home">Accueil</a></li>
+    <li><a href="a-propos.html" data-fr="À propos" data-en="About">À propos</a></li>
+    <li><a href="projets.html" data-fr="Projets" data-en="Projects">Projets</a></li>
+    <li><a href="contact.html" class="active" data-fr="Contact" data-en="Contact">Contact</a></li>
+  </ul>
+  <div class="nav-toggles">
+    <button id="lang-toggle" class="toggle-btn">EN</button>
+    <button id="theme-toggle" class="toggle-btn">☾</button>
+  </div>
+</nav>
+
+<main>
+
+<header class="page-header" style="padding-bottom: 2rem;">
+  <span class="label center" data-fr="Prendre contact" data-en="Get in touch">Prendre contact</span>
+  <h1 class="page-title" data-fr="On se <em>parle</em>." data-en="Let's <em>talk</em>.">On se <em>parle</em>.</h1>
+</header>
+
+<section class="contact-giant">
+  <a href="mailto:enzo.moglia@hotmail.fr" class="contact-giant-link">enzo.moglia@hotmail.fr</a>
+</section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item" data-fr="Disponible Sept. 2026" data-en="Available Sept. 2026">Disponible Sept. 2026</span>
+    <span class="marquee-item" data-fr="Alternance" data-en="Apprenticeship">Alternance</span>
+    <span class="marquee-item">CDI</span>
+    <span class="marquee-item" data-fr="Collaborations" data-en="Collaborations">Collaborations</span>
+    <span class="marquee-item" data-fr="Disponible Sept. 2026" data-en="Available Sept. 2026">Disponible Sept. 2026</span>
+    <span class="marquee-item" data-fr="Alternance" data-en="Apprenticeship">Alternance</span>
+    <span class="marquee-item">CDI</span>
+    <span class="marquee-item" data-fr="Collaborations" data-en="Collaborations">Collaborations</span>
+  </div>
+</div>
+
+<section class="contact-content">
+  <p class="contact-lead reveal" data-fr="Un <em>projet</em>, une opportunité d'alternance ou de CDI, ou juste envie d'échanger autour de la création de contenu ? Je réponds vite." data-en="A <em>project</em>, an apprenticeship or full-time opportunity, or simply want to chat about content creation ? I reply fast.">Un <em>projet</em>, une opportunité d'alternance ou de CDI, ou juste envie d'échanger autour de la création de contenu ? Je réponds vite.</p>
+
+  <div class="contact-grid reveal">
+    <div class="contact-block">
+      <span class="contact-block-label" data-fr="Email" data-en="Email">Email</span>
+      <a href="mailto:enzo.moglia@hotmail.fr" class="contact-block-value">enzo.moglia@hotmail.fr</a>
+    </div>
+    <div class="contact-block">
+      <span class="contact-block-label" data-fr="Téléphone" data-en="Phone">Téléphone</span>
+      <a href="tel:+33625700895" class="contact-block-value">06 25 70 08 95</a>
+    </div>
+    <div class="contact-block">
+      <span class="contact-block-label" data-fr="Localisation" data-en="Location">Localisation</span>
+      <span class="contact-block-value">Lille, France</span>
+    </div>
+    <div class="contact-block">
+      <span class="contact-block-label" data-fr="Réseaux" data-en="Socials">Réseaux</span>
+      <a href="#" class="contact-block-value">LinkedIn · Instagram</a>
+    </div>
+  </div>
+
+  <form class="contact-form reveal">
+    <div class="form-row">
+      <label for="name" data-fr="01 — Votre nom" data-en="01 — Your name">01 — Votre nom</label>
+      <input type="text" id="name" required>
+    </div>
+    <div class="form-row">
+      <label for="email" data-fr="02 — Votre email" data-en="02 — Your email">02 — Votre email</label>
+      <input type="email" id="email" required>
+    </div>
+    <div class="form-row">
+      <label for="subject" data-fr="03 — Sujet" data-en="03 — Subject">03 — Sujet</label>
+      <input type="text" id="subject">
+    </div>
+    <div class="form-row">
+      <label for="message" data-fr="04 — Message" data-en="04 — Message">04 — Message</label>
+      <textarea id="message" required></textarea>
+    </div>
+    <div class="form-submit-wrap">
+      <button type="submit" class="form-submit" data-fr="Envoyer le message →" data-en="Send the message →">Envoyer le message →</button>
+    </div>
+  </form>
+</section>
+
+</main>
+
+<footer>
+  <div class="footer-bottom">
+    <span>© 2026 Enzo Moglia</span>
+    <ul>
+      <li><a href="mailto:enzo.moglia@hotmail.fr">Email</a></li>
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">TikTok</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

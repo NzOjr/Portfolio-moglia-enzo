@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-fr="Enzo Moglia — Portfolio" data-en="Enzo Moglia — Portfolio">Enzo Moglia — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Bricolage+Grotesque:opsz,wght@12..96,200..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="demo-banner" data-fr="✦ Site en construction — V2 de test ✦" data-en="✦ Work in progress — Test V2 ✦">✦ Site en construction — V2 de test ✦</div>
+
+<nav>
+  <a href="index.html" class="logo">Enzo M.</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active" data-fr="Accueil" data-en="Home">Accueil</a></li>
+    <li><a href="a-propos.html" data-fr="À propos" data-en="About">À propos</a></li>
+    <li><a href="projets.html" data-fr="Projets" data-en="Projects">Projets</a></li>
+    <li><a href="contact.html" data-fr="Contact" data-en="Contact">Contact</a></li>
+  </ul>
+  <div class="nav-toggles">
+    <button id="lang-toggle" class="toggle-btn" title="Langue / Language">EN</button>
+    <button id="theme-toggle" class="toggle-btn" title="Thème / Theme">☾</button>
+  </div>
+</nav>
+
+<main>
+
+<header class="hero">
+  <!-- Corners -->
+  <div class="hero-corner top-left">
+    <span data-fr="Portfolio" data-en="Portfolio">Portfolio</span>
+    <span>Vol. 01 / 2026</span>
+  </div>
+  <div class="hero-corner top-right">
+    <span data-fr="Lille, France" data-en="Lille, France">Lille, France</span>
+    <span>50.6°N · 3.0°E</span>
+  </div>
+  <div class="hero-corner bottom-left">
+    <span data-fr="Disponible" data-en="Available">Disponible</span>
+    <span>Sept. 2026</span>
+  </div>
+  <div class="hero-corner bottom-right">
+    <span data-fr="Communication" data-en="Communication">Communication</span>
+    <span data-fr="& création" data-en="& creation">& création</span>
+  </div>
+
+  <!-- Center -->
+  <div class="hero-center">
+    <div class="hero-portrait-circle">
+      <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=400&auto=format&fit=crop" alt="Enzo Moglia">
+      <div class="portrait-orbit">
+        <svg viewBox="0 0 200 200">
+          <defs>
+            <path id="circle" d="M 100, 100 m -80, 0 a 80,80 0 1,1 160,0 a 80,80 0 1,1 -160,0"/>
+          </defs>
+          <text>
+            <textPath href="#circle">✦ Portfolio ✦ Communication ✦ Création ✦ 2026 ✦ Communication ✦</textPath>
+          </text>
+        </svg>
+      </div>
+    </div>
+
+    <h1 class="hero-name">
+      <span class="name-line"><span>Enzo</span></span>
+      <span class="name-line"><span>Moglia</span></span>
+    </h1>
+
+    <p class="hero-subtitle" data-fr="Alternant · Chargé de communication" data-en="Apprentice · Communications officer">Alternant · Chargé de communication</p>
+
+    <p class="hero-pitch" data-fr="Étudiant en BTS Communication à Lille, en alternance pour la Ville de Lomme depuis 2024. Spécialisé dans la communication digitale et les formats courts." data-en="Communication student in Lille, working as an apprentice for the City of Lomme since 2024. Specialised in digital communication and short-form content.">Étudiant en BTS Communication à Lille, en alternance pour la Ville de Lomme depuis 2024. Spécialisé dans la communication digitale et les formats courts.</p>
+  </div>
+
+  <div class="scroll-cue" data-fr="Défiler" data-en="Scroll">Défiler</div>
+</header>
+
+<!-- Marquee -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item" data-fr="Communication" data-en="Communication">Communication</span>
+    <span class="marquee-item" data-fr="Social Media" data-en="Social Media">Social Media</span>
+    <span class="marquee-item" data-fr="Création de contenu" data-en="Content Creation">Création de contenu</span>
+    <span class="marquee-item" data-fr="Stratégie" data-en="Strategy">Stratégie</span>
+    <span class="marquee-item" data-fr="Reels & TikTok" data-en="Reels & TikTok">Reels & TikTok</span>
+    <span class="marquee-item" data-fr="Édition" data-en="Editorial">Édition</span>
+    <span class="marquee-item" data-fr="Communication" data-en="Communication">Communication</span>
+    <span class="marquee-item" data-fr="Social Media" data-en="Social Media">Social Media</span>
+    <span class="marquee-item" data-fr="Création de contenu" data-en="Content Creation">Création de contenu</span>
+    <span class="marquee-item" data-fr="Stratégie" data-en="Strategy">Stratégie</span>
+    <span class="marquee-item" data-fr="Reels & TikTok" data-en="Reels & TikTok">Reels & TikTok</span>
+    <span class="marquee-item" data-fr="Édition" data-en="Editorial">Édition</span>
+  </div>
+</div>
+
+<!-- Mini bio -->
+<section class="mini-bio reveal">
+  <p class="mini-bio-text" data-fr="Avant la communication, j'ai étudié le commerce, travaillé dans une médiathèque publique, et compris que ce qui me passionne vraiment, c'est <em>raconter</em>. Aujourd'hui je conçois des contenus pour la Ville de Lomme et j'apprends, à chaque projet, ce qui fait qu'un message <em>tient</em> ou <em>tombe</em>." data-en="Before communication, I studied business, worked in a public library, and realised what I truly love is <em>storytelling</em>. Today I create content for the City of Lomme, and with every project I learn what makes a message <em>land</em> or <em>fall flat</em>.">Avant la communication, j'ai étudié le commerce, travaillé dans une médiathèque publique, et compris que ce qui me passionne vraiment, c'est <em>raconter</em>. Aujourd'hui je conçois des contenus pour la Ville de Lomme et j'apprends, à chaque projet, ce qui fait qu'un message <em>tient</em> ou <em>tombe</em>.</p>
+</section>
+
+<!-- Featured projects -->
+<section class="featured-projects">
+  <div style="text-align: center; margin-bottom: 4rem;" class="reveal">
+    <span class="label" data-fr="Sélection — 2025" data-en="Selection — 2025">Sélection — 2025</span>
+    <h2 class="section-title" style="margin-top: 1.5rem;" data-fr="Travaux <em>récents</em>." data-en="Recent <em>work</em>.">Travaux <em>récents</em>.</h2>
+  </div>
+
+  <div class="featured-list">
+    <a href="projet-gaston-berger.html" class="featured-item reveal">
+      <div class="featured-image-wrap">
+        <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=1400&auto=format&fit=crop" alt="">
+      </div>
+      <div class="featured-info">
+        <span class="featured-num" data-fr="01 — Projet d'école · Mai 2025" data-en="01 — School project · May 2025">01 — Projet d'école · Mai 2025</span>
+        <h3 class="featured-title" data-fr="E-réputation Gaston Berger" data-en="Gaston Berger E-Reputation">E-réputation Gaston Berger</h3>
+        <p class="featured-desc" data-fr="Audit et plan de communication digitale pour mon propre lycée, en équipe de trois. Du diagnostic stratégique à la mise en page éditoriale sur InDesign." data-en="Digital communication audit and plan for my own high school, in a team of three. From strategic diagnosis to editorial layout on InDesign.">Audit et plan de communication digitale pour mon propre lycée, en équipe de trois. Du diagnostic stratégique à la mise en page éditoriale sur InDesign.</p>
+        <div class="featured-tags">
+          <span class="featured-tag" data-fr="Stratégie" data-en="Strategy">Stratégie</span>
+          <span class="featured-tag" data-fr="Édition" data-en="Editorial">Édition</span>
+          <span class="featured-tag">InDesign</span>
+        </div>
+      </div>
+    </a>
+
+    <a href="#" class="featured-item reveal">
+      <div class="featured-image-wrap">
+        <img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=1400&auto=format&fit=crop" alt="">
+      </div>
+      <div class="featured-info">
+        <span class="featured-num" data-fr="02 — Bientôt · Ville de Lomme" data-en="02 — Coming soon · City of Lomme">02 — Bientôt · Ville de Lomme</span>
+        <h3 class="featured-title" data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</h3>
+        <p class="featured-desc" data-fr="Projet en cours de finalisation pour la Ville de Lomme, à découvrir très prochainement." data-en="Project being finalised for the City of Lomme, available very soon.">Projet en cours de finalisation pour la Ville de Lomme, à découvrir très prochainement.</p>
+      </div>
+    </a>
+
+    <a href="#" class="featured-item reveal">
+      <div class="featured-image-wrap">
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1400&auto=format&fit=crop" alt="">
+      </div>
+      <div class="featured-info">
+        <span class="featured-num" data-fr="03 — Bientôt · Ville de Lomme" data-en="03 — Coming soon · City of Lomme">03 — Bientôt · Ville de Lomme</span>
+        <h3 class="featured-title" data-fr="Bientôt disponible" data-en="Coming soon">Bientôt disponible</h3>
+        <p class="featured-desc" data-fr="Un autre projet à venir, autour de la création vidéo et des formats courts pour les réseaux sociaux." data-en="Another upcoming project around video creation and short-form social media content.">Un autre projet à venir, autour de la création vidéo et des formats courts pour les réseaux sociaux.</p>
+      </div>
+    </a>
+  </div>
+
+  <div style="text-align: center;" class="reveal">
+    <a href="projets.html" class="btn-line" data-fr="Voir tous les projets →" data-en="See all projects →">Voir tous les projets →</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h2 class="footer-top reveal" data-fr="Une idée à<br>faire <em>grandir</em> ?" data-en="An idea to<br><em>grow</em> ?">Une idée à<br>faire <em>grandir</em> ?</h2>
+  <a href="contact.html" class="footer-cta reveal" data-fr="Écrivez-moi →" data-en="Reach out →">Écrivez-moi →</a>
+  <div class="footer-bottom">
+    <span>© 2026 Enzo Moglia</span>
+    <ul>
+      <li><a href="mailto:enzo.moglia@hotmail.fr">Email</a></li>
+      <li><a href="#">LinkedIn</a></li>
+      <li><a href="#">Instagram</a></li>
+      <li><a href="#">TikTok</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
